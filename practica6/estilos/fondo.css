@@ -1,0 +1,53 @@
+body{
+	background: url("../img/fondo.png");
+	font-family: verdana;
+}
+
+div{
+	background: white;
+	width: 70%;
+	margin:20px auto;
+	padding:20px;
+	border-radius: 20px;
+	border: 1px solid gray;
+
+}
+
+	/*centrar titulo y justificar parrafos en cajaprincipal*/
+
+	.cajaprincipal h2{
+		text-align: center;
+	}
+	.cajaprincipal p{
+		text-align: justify;
+
+	}
+	/*centrar todo el texto de caja final*/
+
+	.cajafinal{
+		text-align: center;
+
+	}
+
+	div:hover{
+		background: black;
+		color:white;
+		bonder: 1px solid white;
+	}
+
+.boton-regresar{
+	display: block;
+	width: 150px;
+	margin: 20px auto;
+	padding: 10px;
+	background: hotpink;
+	color: white;
+	text-align: center;
+	text-decoration: none;
+	border-radius: 10px;
+	font-weight: bold;
+}
+
+.boton-regresar:hover{
+	background: hotpink;
+}
